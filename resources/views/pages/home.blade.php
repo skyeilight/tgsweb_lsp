@@ -99,10 +99,10 @@
 
         <!-- Foto profil -->
         <div class="flex justify-center scroll-animate">
-            <img src="/img/lsp.JPG"
-                 alt="Foto LSP"
-                 class="w-full max-w-2xl rounded-3xl shadow-2xl object-cover transform transition duration-700 hover:scale-105">
-        </div>
+            <img src="{{ asset('img/lsp.JPG') }}"
+     alt="Foto LSP"
+     class="w-full max-w-2xl rounded-3xl shadow-2xl object-cover transform transition duration-700 hover:scale-105">
+         </div>
 
         <!-- Deskripsi -->
         <div class="scroll-animate">
@@ -392,9 +392,9 @@
     const prosesSlider = document.getElementById('prosesSlider').children[0];
     const prosesTotal = prosesSlider.children.length;
 
-    function updateProses() {
-        prosesSlider.style.transform = translateX(-${prosesIndex * 100}%);
-    }
+   function updateProses() {
+    prosesSlider.style.transform = 'translateX(-' + (prosesIndex * 100) + '%)';
+}
 
     function prosesNext() {
         prosesIndex = (prosesIndex + 1) % prosesTotal;
